@@ -89,6 +89,23 @@ python reproduction/scripts/make_figure.py
 ```
 aggregate the logs into `reproduction/tables/summary.csv` and `figures/results.png`.
 
+## Common evaluation interface
+`eval_protocol.py` scores any folder of query images with the frozen released AF-CLIP weights (official code fetched into `./code`):
+```
+python eval_protocol.py --ref_dir <ref folder> --query_dir <query folder> --out_dir <out folder> \
+    --category <name> --shots 1 --seed 122 --device cuda:0 --img_size 518
+```
+`--shots 0` is zero-shot (`--ref_dir` ignored); `--shots K` (1 to 8) fills the training-free memory bank with K reference images from `--ref_dir` (drawn with the seed if the folder holds more), i.e. AF-CLIP+. `--category` is accepted for the common interface and unused (the learned prompts take no class name). `--weights {mvtec,visa}` selects the released weights (default `mvtec`; use `visa` when you evaluate on MVTec AD). Queries are scored independently; labels and masks are never read.
+
+Output listing:
+```
+out/
+├── scores.csv      filename,image_score   (higher = more anomalous)
+├── maps/<stem>.npy float16 anomaly map, 518x518, higher = more anomalous
+└── run_info.json   method, official repo + commit, checkpoint SHA-256, image size, shots, seed, torch/cuda versions, wall-clock time
+```
+Pixel maps: **yes**. Tests: `python tests/smoke_test.py --mvtec <MVTec AD root>` (1 category, 2 reference images, 10 queries, finite scores, anomalous > normal on average for 2-shot and 0-shot, same seed twice gives identical scores); the committed log is [logs/smoke_test.log](logs/smoke_test.log).
+
 ## Citation:
 If you found AF-CLIP useful, please cite the original paper (this repository only reproduces it):
 ```
