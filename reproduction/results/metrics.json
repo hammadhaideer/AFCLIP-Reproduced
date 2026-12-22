@@ -1,0 +1,212 @@
+{
+ "fewshot1_mvtec_seed1|mvtec": {
+  "I-AUROC": 95.9409,
+  "I-AP": 98.1463,
+  "P-AUROC": 97.071,
+  "P-PRO": 92.5404
+ },
+ "fewshot1_mvtec_seed2|mvtec": {
+  "I-AUROC": 95.8197,
+  "I-AP": 98.1718,
+  "P-AUROC": 96.8394,
+  "P-PRO": 92.1925
+ },
+ "fewshot1_mvtec_seed3|mvtec": {
+  "I-AUROC": 95.8436,
+  "I-AP": 97.9589,
+  "P-AUROC": 96.8526,
+  "P-PRO": 92.1401
+ },
+ "fewshot1_mvtec_seed4|mvtec": {
+  "I-AUROC": 94.2191,
+  "I-AP": 97.3141,
+  "P-AUROC": 96.8635,
+  "P-PRO": 92.0903
+ },
+ "fewshot1_mvtec_seed5|mvtec": {
+  "I-AUROC": 94.5508,
+  "I-AP": 97.62049999999999,
+  "P-AUROC": 96.8755,
+  "P-PRO": 91.8732
+ },
+ "fewshot1_visa_seed1|visa": {
+  "I-AUROC": 90.6293,
+  "I-AP": 91.2405,
+  "P-AUROC": 98.2136,
+  "P-PRO": 91.6424
+ },
+ "fewshot1_visa_seed2|visa": {
+  "I-AUROC": 91.7221,
+  "I-AP": 92.5812,
+  "P-AUROC": 98.3313,
+  "P-PRO": 92.3407
+ },
+ "fewshot1_visa_seed3|visa": {
+  "I-AUROC": 90.5192,
+  "I-AP": 91.4075,
+  "P-AUROC": 98.23809999999999,
+  "P-PRO": 92.266
+ },
+ "fewshot1_visa_seed4|visa": {
+  "I-AUROC": 90.7977,
+  "I-AP": 91.3161,
+  "P-AUROC": 98.3345,
+  "P-PRO": 92.2597
+ },
+ "fewshot1_visa_seed5|visa": {
+  "I-AUROC": 91.3493,
+  "I-AP": 92.11019999999999,
+  "P-AUROC": 98.288,
+  "P-PRO": 92.475
+ },
+ "fewshot2_mvtec_seed1|mvtec": {
+  "I-AUROC": 96.202,
+  "I-AP": 98.17439999999999,
+  "P-AUROC": 97.2057,
+  "P-PRO": 92.7924
+ },
+ "fewshot2_mvtec_seed2|mvtec": {
+  "I-AUROC": 96.4325,
+  "I-AP": 98.4061,
+  "P-AUROC": 97.2105,
+  "P-PRO": 92.8147
+ },
+ "fewshot2_mvtec_seed3|mvtec": {
+  "I-AUROC": 96.15939999999999,
+  "I-AP": 98.2094,
+  "P-AUROC": 97.1185,
+  "P-PRO": 92.4669
+ },
+ "fewshot2_mvtec_seed4|mvtec": {
+  "I-AUROC": 94.7929,
+  "I-AP": 97.5942,
+  "P-AUROC": 97.28,
+  "P-PRO": 92.8759
+ },
+ "fewshot2_mvtec_seed5|mvtec": {
+  "I-AUROC": 95.22540000000001,
+  "I-AP": 97.953,
+  "P-AUROC": 97.3626,
+  "P-PRO": 92.8102
+ },
+ "fewshot2_visa_seed1|visa": {
+  "I-AUROC": 90.8062,
+  "I-AP": 91.0304,
+  "P-AUROC": 98.43079999999999,
+  "P-PRO": 92.5515
+ },
+ "fewshot2_visa_seed2|visa": {
+  "I-AUROC": 91.7495,
+  "I-AP": 92.36330000000001,
+  "P-AUROC": 98.47930000000001,
+  "P-PRO": 93.1131
+ },
+ "fewshot2_visa_seed3|visa": {
+  "I-AUROC": 92.238,
+  "I-AP": 92.5895,
+  "P-AUROC": 98.4079,
+  "P-PRO": 92.8789
+ },
+ "fewshot2_visa_seed4|visa": {
+  "I-AUROC": 91.0538,
+  "I-AP": 91.3228,
+  "P-AUROC": 98.3983,
+  "P-PRO": 92.81819999999999
+ },
+ "fewshot2_visa_seed5|visa": {
+  "I-AUROC": 91.7729,
+  "I-AP": 92.4765,
+  "P-AUROC": 98.40719999999999,
+  "P-PRO": 93.1531
+ },
+ "fewshot4_mvtec_seed1|mvtec": {
+  "I-AUROC": 97.0382,
+  "I-AP": 98.68679999999999,
+  "P-AUROC": 97.5282,
+  "P-PRO": 93.69669999999999
+ },
+ "fewshot4_mvtec_seed2|mvtec": {
+  "I-AUROC": 97.2914,
+  "I-AP": 98.74159999999999,
+  "P-AUROC": 97.7513,
+  "P-PRO": 93.9299
+ },
+ "fewshot4_mvtec_seed3|mvtec": {
+  "I-AUROC": 97.1027,
+  "I-AP": 98.5394,
+  "P-AUROC": 97.61269999999999,
+  "P-PRO": 93.585
+ },
+ "fewshot4_mvtec_seed4|mvtec": {
+  "I-AUROC": 97.8994,
+  "I-AP": 98.75540000000001,
+  "P-AUROC": 97.6423,
+  "P-PRO": 93.6906
+ },
+ "fewshot4_mvtec_seed5|mvtec": {
+  "I-AUROC": 97.7687,
+  "I-AP": 98.8108,
+  "P-AUROC": 97.7316,
+  "P-PRO": 93.8865
+ },
+ "fewshot4_visa_seed1|visa": {
+  "I-AUROC": 92.6732,
+  "I-AP": 92.80850000000001,
+  "P-AUROC": 98.5569,
+  "P-PRO": 93.05590000000001
+ },
+ "fewshot4_visa_seed2|visa": {
+  "I-AUROC": 93.4245,
+  "I-AP": 93.6476,
+  "P-AUROC": 98.5636,
+  "P-PRO": 93.5821
+ },
+ "fewshot4_visa_seed3|visa": {
+  "I-AUROC": 92.7804,
+  "I-AP": 92.9523,
+  "P-AUROC": 98.5756,
+  "P-PRO": 93.2641
+ },
+ "fewshot4_visa_seed4|visa": {
+  "I-AUROC": 93.2098,
+  "I-AP": 93.6973,
+  "P-AUROC": 98.5395,
+  "P-PRO": 93.3438
+ },
+ "fewshot4_visa_seed5|visa": {
+  "I-AUROC": 92.648,
+  "I-AP": 93.0394,
+  "P-AUROC": 98.50989999999999,
+  "P-PRO": 93.5091
+ },
+ "zeroshot_mvtecweights|visa": {
+  "I-AUROC": 88.4788,
+  "I-AP": 89.89789999999999,
+  "P-AUROC": 96.2452,
+  "P-PRO": 88.72139999999999
+ },
+ "zeroshot_mvtecweights|btad": {
+  "I-AUROC": 94.33319999999999,
+  "I-AP": 95.2645,
+  "P-AUROC": 94.4063,
+  "P-PRO": 78.3778
+ },
+ "zeroshot_mvtecweights|dtd": {
+  "I-AUROC": 97.93610000000001,
+  "I-AP": 99.1458,
+  "P-AUROC": 98.5738,
+  "P-PRO": 93.8202
+ },
+ "zeroshot_mvtecweights|dagm": {
+  "I-AUROC": 98.66460000000001,
+  "I-AP": 94.6088,
+  "P-AUROC": 97.1271,
+  "P-PRO": 93.1027
+ },
+ "zeroshot_visaweights|mvtec": {
+  "I-AUROC": 92.9203,
+  "I-AP": 96.7512,
+  "P-AUROC": 92.3419,
+  "P-PRO": 85.651
+ }
+}
