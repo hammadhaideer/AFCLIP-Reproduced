@@ -1,0 +1,11 @@
+_upstream/
+code/
+data/
+download/
+weight/
+*.pt
+*.pth
+results/maps/
+reproduction/results/maps/
+__pycache__/
+!reproduction/figures/*.png
