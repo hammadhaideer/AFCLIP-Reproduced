@@ -1,4 +1,4 @@
-﻿# AFCLIP-Reproduced: AF-CLIP: Zero-Shot Anomaly Detection via Anomaly-Focused CLIP Adaptation
+# AFCLIP-Reproduced: AF-CLIP: Zero-Shot Anomaly Detection via Anomaly-Focused CLIP Adaptation
 
 **Reproduction** of the paper [AF-CLIP: Zero-Shot Anomaly Detection via Anomaly-Focused CLIP Adaptation](https://arxiv.org/abs/2507.19949) (ACM MM 2025, [doi 10.1145/3746027.3755635](https://doi.org/10.1145/3746027.3755635)). This is **not** the official implementation. Official code: [Faustinaqq/AF-CLIP](https://github.com/Faustinaqq/AF-CLIP).
 
@@ -7,12 +7,12 @@
 ## Introduction
 AF-CLIP adapts a frozen CLIP ViT-L/14@336px for anomaly detection with learnable prompts and a small visual adaptor that aggregates neighbouring patch features, so that local anomalies are emphasised. A training-free memory bank of a few normal images extends it to few-shot detection (AF-CLIP+). A model trained on one industrial dataset is applied to other datasets without further training.
 
-In this reproduction only the evaluation protocol is re-run: the authors' released prompts and adaptors are evaluated, nothing is re-trained. Status: @@STATUS@@
+In this reproduction only the evaluation protocol is re-run: the authors' released prompts and adaptors are evaluated, nothing is re-trained. Status: **in progress** - the full re-run is under way on a GPU server; results, figure and report are added step by step as runs finish.
 
 ![](figures/results.png)
 
 ## Reproduction results (paper vs reproduced)
-@@SUMMARY@@
+_Pending: the table is filled in from the re-run logs once all runs are finished. No number is shown until it comes from a run._
 
 Run records, per-run values and every deviation from the paper's setup are in [reproduction/REPRODUCTION.md](reproduction/REPRODUCTION.md).
 
