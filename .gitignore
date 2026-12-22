@@ -23,3 +23,5 @@ code/
 results/maps/
 reproduction/results/maps/
 !reproduction/figures/*.png
+!logs/
+!logs/smoke_test.log
