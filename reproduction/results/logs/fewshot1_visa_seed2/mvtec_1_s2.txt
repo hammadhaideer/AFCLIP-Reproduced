@@ -1,0 +1,53 @@
+[main.py][line:67][INFO] --------args----------
+[main.py][line:69][INFO] clip_download_dir: ./download/clip/
+[main.py][line:69][INFO] data_dir: <WORK>/data
+[main.py][line:69][INFO] dataset: mvtec
+[main.py][line:69][INFO] model: ViT-L/14@336px
+[main.py][line:69][INFO] batch_size: 8
+[main.py][line:69][INFO] lr: 0.0001
+[main.py][line:69][INFO] alpha: 0.1
+[main.py][line:69][INFO] epochs: 2
+[main.py][line:69][INFO] prompt_len: 12
+[main.py][line:69][INFO] category: None
+[main.py][line:69][INFO] fewshot: 1
+[main.py][line:69][INFO] seed: 2
+[main.py][line:69][INFO] log_dir: <WORK>/reproduction/results/logs/fewshot1_visa_seed2
+[main.py][line:69][INFO] suffix: defect
+[main.py][line:69][INFO] img_size: 518
+[main.py][line:69][INFO] feature_layers: [6, 12, 18, 24]
+[main.py][line:69][INFO] test_dataset: ['visa']
+[main.py][line:69][INFO] weight: ./weight
+[main.py][line:69][INFO] vis: 0
+[main.py][line:69][INFO] vis_dir: ./vis_results/
+[main.py][line:69][INFO] memory_layers: [6, 12, 18, 24]
+[main.py][line:69][INFO] lambda1: 1
+[main.py][line:69][INFO] lambda2: 1
+[main.py][line:70][INFO] --------args----------
+
+[main.py][line:184][INFO] ---------------------------visa------------------------------
+[utils.py][line:284][INFO] candle, ['candle/Data/Images/Normal/0086.JPG']
+[utils.py][line:301][INFO] Category candle: Sample_CLS_AUROC: 0.931600 Sample_CLS_AP: 0.932173 Sample_CLS_max-F1: 0.867925 Pixel_AUROC: 0.993157 Pixel_AP: 0.253189 Pixel_max-F1: 0.391884 Pixel_PRO: 0.977753 
+[utils.py][line:284][INFO] capsules, ['capsules/Data/Images/Normal/503.JPG']
+[utils.py][line:301][INFO] Category capsules: Sample_CLS_AUROC: 0.918333 Sample_CLS_AP: 0.954494 Sample_CLS_max-F1: 0.885714 Pixel_AUROC: 0.987091 Pixel_AP: 0.454336 Pixel_max-F1: 0.519418 Pixel_PRO: 0.910330 
+[utils.py][line:284][INFO] cashew, ['cashew/Data/Images/Normal/441.JPG']
+[utils.py][line:301][INFO] Category cashew: Sample_CLS_AUROC: 0.937000 Sample_CLS_AP: 0.970037 Sample_CLS_max-F1: 0.910891 Pixel_AUROC: 0.992788 Pixel_AP: 0.651778 Pixel_max-F1: 0.660325 Pixel_PRO: 0.961806 
+[utils.py][line:284][INFO] chewinggum, ['chewinggum/Data/Images/Normal/464.JPG']
+[utils.py][line:301][INFO] Category chewinggum: Sample_CLS_AUROC: 0.982000 Sample_CLS_AP: 0.992326 Sample_CLS_max-F1: 0.969072 Pixel_AUROC: 0.995977 Pixel_AP: 0.787837 Pixel_max-F1: 0.714281 Pixel_PRO: 0.935599 
+[utils.py][line:284][INFO] fryum, ['fryum/Data/Images/Normal/270.JPG']
+[utils.py][line:301][INFO] Category fryum: Sample_CLS_AUROC: 0.978000 Sample_CLS_AP: 0.991140 Sample_CLS_max-F1: 0.959184 Pixel_AUROC: 0.971512 Pixel_AP: 0.439079 Pixel_max-F1: 0.495089 Pixel_PRO: 0.927399 
+[utils.py][line:284][INFO] macaroni1, ['macaroni1/Data/Images/Normal/0171.JPG']
+[utils.py][line:301][INFO] Category macaroni1: Sample_CLS_AUROC: 0.926800 Sample_CLS_AP: 0.930168 Sample_CLS_max-F1: 0.849741 Pixel_AUROC: 0.996539 Pixel_AP: 0.227027 Pixel_max-F1: 0.297434 Pixel_PRO: 0.955833 
+[utils.py][line:284][INFO] macaroni2, ['macaroni2/Data/Images/Normal/0157.JPG']
+[utils.py][line:301][INFO] Category macaroni2: Sample_CLS_AUROC: 0.697600 Sample_CLS_AP: 0.696352 Sample_CLS_max-F1: 0.705455 Pixel_AUROC: 0.978583 Pixel_AP: 0.078432 Pixel_max-F1: 0.167560 Pixel_PRO: 0.828462 
+[utils.py][line:284][INFO] pcb1, ['pcb1/Data/Images/Normal/0258.JPG']
+[utils.py][line:301][INFO] Category pcb1: Sample_CLS_AUROC: 0.930600 Sample_CLS_AP: 0.924369 Sample_CLS_max-F1: 0.869565 Pixel_AUROC: 0.986447 Pixel_AP: 0.625963 Pixel_max-F1: 0.606555 Pixel_PRO: 0.924728 
+[utils.py][line:284][INFO] pcb2, ['pcb2/Data/Images/Normal/0008.JPG']
+[utils.py][line:301][INFO] Category pcb2: Sample_CLS_AUROC: 0.823000 Sample_CLS_AP: 0.828438 Sample_CLS_max-F1: 0.779343 Pixel_AUROC: 0.968485 Pixel_AP: 0.236317 Pixel_max-F1: 0.310673 Pixel_PRO: 0.868468 
+[utils.py][line:284][INFO] pcb3, ['pcb3/Data/Images/Normal/0467.JPG']
+[utils.py][line:301][INFO] Category pcb3: Sample_CLS_AUROC: 0.902970 Sample_CLS_AP: 0.909367 Sample_CLS_max-F1: 0.831776 Pixel_AUROC: 0.961684 Pixel_AP: 0.379501 Pixel_max-F1: 0.450930 Pixel_PRO: 0.892760 
+[utils.py][line:284][INFO] pcb4, ['pcb4/Data/Images/Normal/0258.JPG']
+[utils.py][line:301][INFO] Category pcb4: Sample_CLS_AUROC: 0.985545 Sample_CLS_AP: 0.984562 Sample_CLS_max-F1: 0.952381 Pixel_AUROC: 0.976667 Pixel_AP: 0.411905 Pixel_max-F1: 0.427300 Pixel_PRO: 0.932264 
+[utils.py][line:284][INFO] pipe_fryum, ['pipe_fryum/Data/Images/Normal/154.JPG']
+[utils.py][line:301][INFO] Category pipe_fryum: Sample_CLS_AUROC: 0.993200 Sample_CLS_AP: 0.996323 Sample_CLS_max-F1: 0.980392 Pixel_AUROC: 0.990829 Pixel_AP: 0.509181 Pixel_max-F1: 0.589753 Pixel_PRO: 0.965482 
+[utils.py][line:305][INFO] Average: Sample_CLS_AUROC: 0.917221 Sample_CLS_AP: 0.925812 Sample_CLS_max-F1: 0.880120 Pixel_AUROC: 0.983313 Pixel_AP: 0.421212 Pixel_max-F1: 0.469267 Pixel_PRO: 0.923407 
+[main.py][line:186][INFO] -------------------------------------------------------------
