@@ -1,0 +1,59 @@
+[main.py][line:67][INFO] --------args----------
+[main.py][line:69][INFO] clip_download_dir: ./download/clip/
+[main.py][line:69][INFO] data_dir: <WORK>/data
+[main.py][line:69][INFO] dataset: visa
+[main.py][line:69][INFO] model: ViT-L/14@336px
+[main.py][line:69][INFO] batch_size: 8
+[main.py][line:69][INFO] lr: 0.0001
+[main.py][line:69][INFO] alpha: 0.1
+[main.py][line:69][INFO] epochs: 2
+[main.py][line:69][INFO] prompt_len: 12
+[main.py][line:69][INFO] category: None
+[main.py][line:69][INFO] fewshot: 4
+[main.py][line:69][INFO] seed: 5
+[main.py][line:69][INFO] log_dir: <WORK>/reproduction/results/logs/fewshot4_mvtec_seed5
+[main.py][line:69][INFO] suffix: defect
+[main.py][line:69][INFO] img_size: 518
+[main.py][line:69][INFO] feature_layers: [6, 12, 18, 24]
+[main.py][line:69][INFO] test_dataset: ['mvtec']
+[main.py][line:69][INFO] weight: ./weight
+[main.py][line:69][INFO] vis: 0
+[main.py][line:69][INFO] vis_dir: ./vis_results/
+[main.py][line:69][INFO] memory_layers: [6, 12, 18, 24]
+[main.py][line:69][INFO] lambda1: 1
+[main.py][line:69][INFO] lambda2: 1
+[main.py][line:70][INFO] --------args----------
+
+[main.py][line:184][INFO] ---------------------------mvtec------------------------------
+[utils.py][line:284][INFO] carpet, ['<WORK>/data/mvtec/carpet/train/good/097.png', '<WORK>/data/mvtec/carpet/train/good/072.png', '<WORK>/data/mvtec/carpet/train/good/112.png', '<WORK>/data/mvtec/carpet/train/good/034.png']
+[utils.py][line:301][INFO] Category carpet: Sample_CLS_AUROC: 0.999197 Sample_CLS_AP: 0.999749 Sample_CLS_max-F1: 0.994413 Pixel_AUROC: 0.994302 Pixel_AP: 0.791175 Pixel_max-F1: 0.731143 Pixel_PRO: 0.977237 
+[utils.py][line:284][INFO] grid, ['<WORK>/data/mvtec/grid/train/good/104.png', '<WORK>/data/mvtec/grid/train/good/092.png', '<WORK>/data/mvtec/grid/train/good/222.png', '<WORK>/data/mvtec/grid/train/good/148.png']
+[utils.py][line:301][INFO] Category grid: Sample_CLS_AUROC: 0.988304 Sample_CLS_AP: 0.996541 Sample_CLS_max-F1: 0.991150 Pixel_AUROC: 0.983028 Pixel_AP: 0.407287 Pixel_max-F1: 0.452115 Pixel_PRO: 0.939753 
+[utils.py][line:284][INFO] leather, ['<WORK>/data/mvtec/leather/train/good/056.png', '<WORK>/data/mvtec/leather/train/good/017.png', '<WORK>/data/mvtec/leather/train/good/091.png', '<WORK>/data/mvtec/leather/train/good/087.png']
+[utils.py][line:301][INFO] Category leather: Sample_CLS_AUROC: 1.000000 Sample_CLS_AP: 1.000000 Sample_CLS_max-F1: 1.000000 Pixel_AUROC: 0.995503 Pixel_AP: 0.590267 Pixel_max-F1: 0.543957 Pixel_PRO: 0.988337 
+[utils.py][line:284][INFO] tile, ['<WORK>/data/mvtec/tile/train/good/105.png', '<WORK>/data/mvtec/tile/train/good/168.png', '<WORK>/data/mvtec/tile/train/good/197.png', '<WORK>/data/mvtec/tile/train/good/004.png']
+[utils.py][line:301][INFO] Category tile: Sample_CLS_AUROC: 1.000000 Sample_CLS_AP: 1.000000 Sample_CLS_max-F1: 1.000000 Pixel_AUROC: 0.981023 Pixel_AP: 0.824528 Pixel_max-F1: 0.732577 Pixel_PRO: 0.954729 
+[utils.py][line:284][INFO] wood, ['<WORK>/data/mvtec/wood/train/good/246.png', '<WORK>/data/mvtec/wood/train/good/106.png', '<WORK>/data/mvtec/wood/train/good/197.png', '<WORK>/data/mvtec/wood/train/good/007.png']
+[utils.py][line:301][INFO] Category wood: Sample_CLS_AUROC: 0.992982 Sample_CLS_AP: 0.997818 Sample_CLS_max-F1: 0.983333 Pixel_AUROC: 0.972590 Pixel_AP: 0.746808 Pixel_max-F1: 0.689727 Pixel_PRO: 0.956653 
+[utils.py][line:284][INFO] bottle, ['<WORK>/data/mvtec/bottle/train/good/018.png', '<WORK>/data/mvtec/bottle/train/good/090.png', '<WORK>/data/mvtec/bottle/train/good/177.png', '<WORK>/data/mvtec/bottle/train/good/031.png']
+[utils.py][line:301][INFO] Category bottle: Sample_CLS_AUROC: 0.996825 Sample_CLS_AP: 0.998984 Sample_CLS_max-F1: 0.992126 Pixel_AUROC: 0.986973 Pixel_AP: 0.848054 Pixel_max-F1: 0.777295 Pixel_PRO: 0.962028 
+[utils.py][line:284][INFO] cable, ['<WORK>/data/mvtec/cable/train/good/047.png', '<WORK>/data/mvtec/cable/train/good/207.png', '<WORK>/data/mvtec/cable/train/good/011.png', '<WORK>/data/mvtec/cable/train/good/203.png']
+[utils.py][line:301][INFO] Category cable: Sample_CLS_AUROC: 0.986319 Sample_CLS_AP: 0.991471 Sample_CLS_max-F1: 0.951351 Pixel_AUROC: 0.969595 Pixel_AP: 0.577952 Pixel_max-F1: 0.575961 Pixel_PRO: 0.888707 
+[utils.py][line:284][INFO] capsule, ['<WORK>/data/mvtec/capsule/train/good/117.png', '<WORK>/data/mvtec/capsule/train/good/077.png', '<WORK>/data/mvtec/capsule/train/good/095.png', '<WORK>/data/mvtec/capsule/train/good/040.png']
+[utils.py][line:301][INFO] Category capsule: Sample_CLS_AUROC: 0.986438 Sample_CLS_AP: 0.997082 Sample_CLS_max-F1: 0.977578 Pixel_AUROC: 0.990091 Pixel_AP: 0.500593 Pixel_max-F1: 0.495311 Pixel_PRO: 0.973998 
+[utils.py][line:284][INFO] hazelnut, ['<WORK>/data/mvtec/hazelnut/train/good/106.png', '<WORK>/data/mvtec/hazelnut/train/good/298.png', '<WORK>/data/mvtec/hazelnut/train/good/168.png', '<WORK>/data/mvtec/hazelnut/train/good/020.png']
+[utils.py][line:301][INFO] Category hazelnut: Sample_CLS_AUROC: 1.000000 Sample_CLS_AP: 1.000000 Sample_CLS_max-F1: 1.000000 Pixel_AUROC: 0.992775 Pixel_AP: 0.779731 Pixel_max-F1: 0.746820 Pixel_PRO: 0.961577 
+[utils.py][line:284][INFO] metal_nut, ['<WORK>/data/mvtec/metal_nut/train/good/061.png', '<WORK>/data/mvtec/metal_nut/train/good/126.png', '<WORK>/data/mvtec/metal_nut/train/good/215.png', '<WORK>/data/mvtec/metal_nut/train/good/048.png']
+[utils.py][line:301][INFO] Category metal_nut: Sample_CLS_AUROC: 1.000000 Sample_CLS_AP: 1.000000 Sample_CLS_max-F1: 1.000000 Pixel_AUROC: 0.956506 Pixel_AP: 0.720752 Pixel_max-F1: 0.707422 Pixel_PRO: 0.945911 
+[utils.py][line:284][INFO] pill, ['<WORK>/data/mvtec/pill/train/good/036.png', '<WORK>/data/mvtec/pill/train/good/002.png', '<WORK>/data/mvtec/pill/train/good/023.png', '<WORK>/data/mvtec/pill/train/good/187.png']
+[utils.py][line:301][INFO] Category pill: Sample_CLS_AUROC: 0.976541 Sample_CLS_AP: 0.995494 Sample_CLS_max-F1: 0.975265 Pixel_AUROC: 0.968075 Pixel_AP: 0.632792 Pixel_max-F1: 0.627611 Pixel_PRO: 0.974296 
+[utils.py][line:284][INFO] screw, ['<WORK>/data/mvtec/screw/train/good/037.png', '<WORK>/data/mvtec/screw/train/good/090.png', '<WORK>/data/mvtec/screw/train/good/286.png', '<WORK>/data/mvtec/screw/train/good/065.png']
+[utils.py][line:301][INFO] Category screw: Sample_CLS_AUROC: 0.800369 Sample_CLS_AP: 0.900721 Sample_CLS_max-F1: 0.885496 Pixel_AUROC: 0.982641 Pixel_AP: 0.318857 Pixel_max-F1: 0.347640 Pixel_PRO: 0.919750 
+[utils.py][line:284][INFO] toothbrush, ['<WORK>/data/mvtec/toothbrush/train/good/003.png', '<WORK>/data/mvtec/toothbrush/train/good/036.png', '<WORK>/data/mvtec/toothbrush/train/good/028.png', '<WORK>/data/mvtec/toothbrush/train/good/017.png']
+[utils.py][line:301][INFO] Category toothbrush: Sample_CLS_AUROC: 0.975000 Sample_CLS_AP: 0.990298 Sample_CLS_max-F1: 0.952381 Pixel_AUROC: 0.993191 Pixel_AP: 0.690808 Pixel_max-F1: 0.695724 Pixel_PRO: 0.937141 
+[utils.py][line:284][INFO] transistor, ['<WORK>/data/mvtec/transistor/train/good/098.png', '<WORK>/data/mvtec/transistor/train/good/090.png', '<WORK>/data/mvtec/transistor/train/good/022.png', '<WORK>/data/mvtec/transistor/train/good/027.png']
+[utils.py][line:301][INFO] Category transistor: Sample_CLS_AUROC: 0.970417 Sample_CLS_AP: 0.955214 Sample_CLS_max-F1: 0.915663 Pixel_AUROC: 0.909653 Pixel_AP: 0.510639 Pixel_max-F1: 0.503512 Pixel_PRO: 0.763099 
+[utils.py][line:284][INFO] zipper, ['<WORK>/data/mvtec/zipper/train/good/166.png', '<WORK>/data/mvtec/zipper/train/good/097.png', '<WORK>/data/mvtec/zipper/train/good/233.png', '<WORK>/data/mvtec/zipper/train/good/032.png']
+[utils.py][line:301][INFO] Category zipper: Sample_CLS_AUROC: 0.992910 Sample_CLS_AP: 0.998246 Sample_CLS_max-F1: 0.987342 Pixel_AUROC: 0.983788 Pixel_AP: 0.649727 Pixel_max-F1: 0.635287 Pixel_PRO: 0.939765 
+[utils.py][line:305][INFO] Average: Sample_CLS_AUROC: 0.977687 Sample_CLS_AP: 0.988108 Sample_CLS_max-F1: 0.973740 Pixel_AUROC: 0.977316 Pixel_AP: 0.639331 Pixel_max-F1: 0.617473 Pixel_PRO: 0.938865 
+[main.py][line:186][INFO] -------------------------------------------------------------
