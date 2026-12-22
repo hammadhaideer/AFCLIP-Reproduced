@@ -1,0 +1,59 @@
+[main.py][line:67][INFO] --------args----------
+[main.py][line:69][INFO] clip_download_dir: ./download/clip/
+[main.py][line:69][INFO] data_dir: <WORK>/data
+[main.py][line:69][INFO] dataset: visa
+[main.py][line:69][INFO] model: ViT-L/14@336px
+[main.py][line:69][INFO] batch_size: 8
+[main.py][line:69][INFO] lr: 0.0001
+[main.py][line:69][INFO] alpha: 0.1
+[main.py][line:69][INFO] epochs: 2
+[main.py][line:69][INFO] prompt_len: 12
+[main.py][line:69][INFO] category: None
+[main.py][line:69][INFO] fewshot: 2
+[main.py][line:69][INFO] seed: 5
+[main.py][line:69][INFO] log_dir: <WORK>/reproduction/results/logs/fewshot2_mvtec_seed5
+[main.py][line:69][INFO] suffix: defect
+[main.py][line:69][INFO] img_size: 518
+[main.py][line:69][INFO] feature_layers: [6, 12, 18, 24]
+[main.py][line:69][INFO] test_dataset: ['mvtec']
+[main.py][line:69][INFO] weight: ./weight
+[main.py][line:69][INFO] vis: 0
+[main.py][line:69][INFO] vis_dir: ./vis_results/
+[main.py][line:69][INFO] memory_layers: [6, 12, 18, 24]
+[main.py][line:69][INFO] lambda1: 1
+[main.py][line:69][INFO] lambda2: 1
+[main.py][line:70][INFO] --------args----------
+
+[main.py][line:184][INFO] ---------------------------mvtec------------------------------
+[utils.py][line:284][INFO] carpet, ['<WORK>/data/mvtec/carpet/train/good/097.png', '<WORK>/data/mvtec/carpet/train/good/072.png']
+[utils.py][line:301][INFO] Category carpet: Sample_CLS_AUROC: 0.999197 Sample_CLS_AP: 0.999749 Sample_CLS_max-F1: 0.994413 Pixel_AUROC: 0.993976 Pixel_AP: 0.784662 Pixel_max-F1: 0.730331 Pixel_PRO: 0.977250 
+[utils.py][line:284][INFO] grid, ['<WORK>/data/mvtec/grid/train/good/104.png', '<WORK>/data/mvtec/grid/train/good/092.png']
+[utils.py][line:301][INFO] Category grid: Sample_CLS_AUROC: 0.984962 Sample_CLS_AP: 0.995789 Sample_CLS_max-F1: 0.991150 Pixel_AUROC: 0.977255 Pixel_AP: 0.388436 Pixel_max-F1: 0.424761 Pixel_PRO: 0.914814 
+[utils.py][line:284][INFO] leather, ['<WORK>/data/mvtec/leather/train/good/056.png', '<WORK>/data/mvtec/leather/train/good/017.png']
+[utils.py][line:301][INFO] Category leather: Sample_CLS_AUROC: 1.000000 Sample_CLS_AP: 1.000000 Sample_CLS_max-F1: 1.000000 Pixel_AUROC: 0.995328 Pixel_AP: 0.578540 Pixel_max-F1: 0.536813 Pixel_PRO: 0.987646 
+[utils.py][line:284][INFO] tile, ['<WORK>/data/mvtec/tile/train/good/105.png', '<WORK>/data/mvtec/tile/train/good/168.png']
+[utils.py][line:301][INFO] Category tile: Sample_CLS_AUROC: 1.000000 Sample_CLS_AP: 1.000000 Sample_CLS_max-F1: 1.000000 Pixel_AUROC: 0.980563 Pixel_AP: 0.823363 Pixel_max-F1: 0.732977 Pixel_PRO: 0.957661 
+[utils.py][line:284][INFO] wood, ['<WORK>/data/mvtec/wood/train/good/246.png', '<WORK>/data/mvtec/wood/train/good/106.png']
+[utils.py][line:301][INFO] Category wood: Sample_CLS_AUROC: 0.991228 Sample_CLS_AP: 0.997345 Sample_CLS_max-F1: 0.983333 Pixel_AUROC: 0.974212 Pixel_AP: 0.750350 Pixel_max-F1: 0.689545 Pixel_PRO: 0.959225 
+[utils.py][line:284][INFO] bottle, ['<WORK>/data/mvtec/bottle/train/good/018.png', '<WORK>/data/mvtec/bottle/train/good/090.png']
+[utils.py][line:301][INFO] Category bottle: Sample_CLS_AUROC: 0.996825 Sample_CLS_AP: 0.998984 Sample_CLS_max-F1: 0.992126 Pixel_AUROC: 0.986781 Pixel_AP: 0.850157 Pixel_max-F1: 0.779105 Pixel_PRO: 0.960671 
+[utils.py][line:284][INFO] cable, ['<WORK>/data/mvtec/cable/train/good/047.png', '<WORK>/data/mvtec/cable/train/good/207.png']
+[utils.py][line:301][INFO] Category cable: Sample_CLS_AUROC: 0.978261 Sample_CLS_AP: 0.986958 Sample_CLS_max-F1: 0.950820 Pixel_AUROC: 0.966255 Pixel_AP: 0.555098 Pixel_max-F1: 0.551043 Pixel_PRO: 0.879972 
+[utils.py][line:284][INFO] capsule, ['<WORK>/data/mvtec/capsule/train/good/117.png', '<WORK>/data/mvtec/capsule/train/good/077.png']
+[utils.py][line:301][INFO] Category capsule: Sample_CLS_AUROC: 0.734743 Sample_CLS_AP: 0.920431 Sample_CLS_max-F1: 0.935622 Pixel_AUROC: 0.979629 Pixel_AP: 0.216507 Pixel_max-F1: 0.319311 Pixel_PRO: 0.934149 
+[utils.py][line:284][INFO] hazelnut, ['<WORK>/data/mvtec/hazelnut/train/good/106.png', '<WORK>/data/mvtec/hazelnut/train/good/298.png']
+[utils.py][line:301][INFO] Category hazelnut: Sample_CLS_AUROC: 1.000000 Sample_CLS_AP: 1.000000 Sample_CLS_max-F1: 1.000000 Pixel_AUROC: 0.992450 Pixel_AP: 0.768336 Pixel_max-F1: 0.740251 Pixel_PRO: 0.964389 
+[utils.py][line:284][INFO] metal_nut, ['<WORK>/data/mvtec/metal_nut/train/good/061.png', '<WORK>/data/mvtec/metal_nut/train/good/126.png']
+[utils.py][line:301][INFO] Category metal_nut: Sample_CLS_AUROC: 0.997067 Sample_CLS_AP: 0.999295 Sample_CLS_max-F1: 0.994652 Pixel_AUROC: 0.950999 Pixel_AP: 0.693702 Pixel_max-F1: 0.681462 Pixel_PRO: 0.936731 
+[utils.py][line:284][INFO] pill, ['<WORK>/data/mvtec/pill/train/good/036.png', '<WORK>/data/mvtec/pill/train/good/002.png']
+[utils.py][line:301][INFO] Category pill: Sample_CLS_AUROC: 0.970267 Sample_CLS_AP: 0.994440 Sample_CLS_max-F1: 0.968421 Pixel_AUROC: 0.964033 Pixel_AP: 0.612941 Pixel_max-F1: 0.613057 Pixel_PRO: 0.971788 
+[utils.py][line:284][INFO] screw, ['<WORK>/data/mvtec/screw/train/good/037.png', '<WORK>/data/mvtec/screw/train/good/090.png']
+[utils.py][line:301][INFO] Category screw: Sample_CLS_AUROC: 0.729248 Sample_CLS_AP: 0.887930 Sample_CLS_max-F1: 0.875472 Pixel_AUROC: 0.971498 Pixel_AP: 0.196613 Pixel_max-F1: 0.252167 Pixel_PRO: 0.871895 
+[utils.py][line:284][INFO] toothbrush, ['<WORK>/data/mvtec/toothbrush/train/good/003.png', '<WORK>/data/mvtec/toothbrush/train/good/036.png']
+[utils.py][line:301][INFO] Category toothbrush: Sample_CLS_AUROC: 0.975000 Sample_CLS_AP: 0.990619 Sample_CLS_max-F1: 0.952381 Pixel_AUROC: 0.993433 Pixel_AP: 0.692707 Pixel_max-F1: 0.701094 Pixel_PRO: 0.937558 
+[utils.py][line:284][INFO] transistor, ['<WORK>/data/mvtec/transistor/train/good/098.png', '<WORK>/data/mvtec/transistor/train/good/090.png']
+[utils.py][line:301][INFO] Category transistor: Sample_CLS_AUROC: 0.947500 Sample_CLS_AP: 0.926771 Sample_CLS_max-F1: 0.857143 Pixel_AUROC: 0.894733 Pixel_AP: 0.483785 Pixel_max-F1: 0.480493 Pixel_PRO: 0.728162 
+[utils.py][line:284][INFO] zipper, ['<WORK>/data/mvtec/zipper/train/good/166.png', '<WORK>/data/mvtec/zipper/train/good/097.png']
+[utils.py][line:301][INFO] Category zipper: Sample_CLS_AUROC: 0.979517 Sample_CLS_AP: 0.994641 Sample_CLS_max-F1: 0.959350 Pixel_AUROC: 0.983245 Pixel_AP: 0.649984 Pixel_max-F1: 0.632506 Pixel_PRO: 0.939613 
+[utils.py][line:305][INFO] Average: Sample_CLS_AUROC: 0.952254 Sample_CLS_AP: 0.979530 Sample_CLS_max-F1: 0.963659 Pixel_AUROC: 0.973626 Pixel_AP: 0.603012 Pixel_max-F1: 0.590994 Pixel_PRO: 0.928102 
+[main.py][line:186][INFO] -------------------------------------------------------------
