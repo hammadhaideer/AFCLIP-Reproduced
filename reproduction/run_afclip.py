@@ -1,6 +1,6 @@
 """Thin launcher around the authors' unmodified main.py.
 
-Two compatibility shims, both outside the authors' files and neither touching the method or the metrics:
+Three compatibility shims, all outside the authors' files and none touching the method or the metrics:
   1. pandas >= 2 removed DataFrame.append, which the authors' compute_pro() (util/utils.py) calls once per
      threshold. A concat-based drop-in with identical semantics is installed.
   2. compute_pro() re-labels every ground-truth mask at every one of its 200 thresholds, which makes the PRO
