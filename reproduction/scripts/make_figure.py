@@ -8,6 +8,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 rows = list(csv.DictReader(open(os.path.join(ROOT, "tables", "summary.csv"), encoding="utf-8")))
 NAMES = {"mvtec": "MVTec AD", "visa": "VisA", "btad": "BTAD", "dagm": "DAGM", "dtd": "DTD"}
 groups = [("0-shot", d) for d in ("mvtec", "visa", "btad", "dagm", "dtd")] + [(f"{k}-shot", d) for d in ("mvtec", "visa") for k in (1, 2, 4)]
+os.makedirs(os.path.join(ROOT, "..", "figures"), exist_ok=True)
 F.apply()
 fig, axes = plt.subplots(2, 1, figsize=(10, 6.6))
 for ax, metric, title, floor in zip(axes, ("I-AUROC", "P-PRO"), ("Image-level AUROC (%)", "Pixel-level PRO (%)"), (70, 60)):
