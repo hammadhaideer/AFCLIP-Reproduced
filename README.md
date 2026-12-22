@@ -7,12 +7,59 @@
 ## Introduction
 AF-CLIP adapts a frozen CLIP ViT-L/14@336px for anomaly detection with learnable prompts and a small visual adaptor that aggregates neighbouring patch features, so that local anomalies are emphasised. A training-free memory bank of a few normal images extends it to few-shot detection (AF-CLIP+). A model trained on one industrial dataset is applied to other datasets without further training.
 
-In this reproduction only the evaluation protocol is re-run: the authors' released prompts and adaptors are evaluated, nothing is re-trained. Status: **in progress** - the full re-run is under way on a GPU server; results, figure and report are added step by step as runs finish.
+In this reproduction only the evaluation protocol is re-run: the authors' released prompts and adaptors are evaluated, nothing is re-trained. Status: **reproduced** (all 20 zero-shot values within 0.1 points of the paper; all 24 few-shot values within one standard deviation of the paper).
 
 ![](figures/results.png)
 
 ## Reproduction results (paper vs reproduced)
-_Pending: the table is filled in from the re-run logs once all runs are finished. No number is shown until it comes from a run._
+| Dataset | Metric | Shots | Paper | Reproduced (mean ± std over seeds) | Diff |
+|---|---|---|---|---|---|
+| MVTec AD | I-AUROC | 0 | 92.9 | 92.92 | +0.02 |
+| MVTec AD | I-AP | 0 | 96.8 | 96.75 | -0.05 |
+| MVTec AD | P-AUROC | 0 | 92.3 | 92.34 | +0.04 |
+| MVTec AD | P-PRO | 0 | 85.7 | 85.65 | -0.05 |
+| VisA | I-AUROC | 0 | 88.5 | 88.48 | -0.02 |
+| VisA | I-AP | 0 | 90.0 | 89.90 | -0.10 |
+| VisA | P-AUROC | 0 | 96.2 | 96.25 | +0.05 |
+| VisA | P-PRO | 0 | 88.7 | 88.72 | +0.02 |
+| BTAD | I-AUROC | 0 | 94.3 | 94.33 | +0.03 |
+| BTAD | I-AP | 0 | 95.2 | 95.26 | +0.06 |
+| BTAD | P-AUROC | 0 | 94.4 | 94.41 | +0.01 |
+| BTAD | P-PRO | 0 | 78.3 | 78.38 | +0.08 |
+| DAGM | I-AUROC | 0 | 98.7 | 98.66 | -0.04 |
+| DAGM | I-AP | 0 | 94.6 | 94.61 | +0.01 |
+| DAGM | P-AUROC | 0 | 97.1 | 97.13 | +0.03 |
+| DAGM | P-PRO | 0 | 93.1 | 93.10 | +0.00 |
+| DTD-Synthetic | I-AUROC | 0 | 97.9 | 97.94 | +0.04 |
+| DTD-Synthetic | I-AP | 0 | 99.1 | 99.15 | +0.05 |
+| DTD-Synthetic | P-AUROC | 0 | 98.6 | 98.57 | -0.03 |
+| DTD-Synthetic | P-PRO | 0 | 93.8 | 93.82 | +0.02 |
+| MVTec AD | I-AUROC | 1 | 95.5 ± 1.3 | 95.27 ± 0.82 | -0.23 |
+| MVTec AD | I-AP | 1 | 98.0 ± 0.5 | 97.84 ± 0.37 | -0.16 |
+| MVTec AD | P-AUROC | 1 | 96.8 ± 0.4 | 96.90 ± 0.10 | +0.10 |
+| MVTec AD | P-PRO | 1 | 92.6 ± 0.8 | 92.17 ± 0.24 | -0.43 |
+| MVTec AD | I-AUROC | 2 | 96.5 ± 1.3 | 95.76 ± 0.71 | -0.74 |
+| MVTec AD | I-AP | 2 | 98.4 ± 0.5 | 98.07 ± 0.31 | -0.33 |
+| MVTec AD | P-AUROC | 2 | 97.1 ± 0.3 | 97.24 ± 0.09 | +0.14 |
+| MVTec AD | P-PRO | 2 | 93.1 ± 0.7 | 92.75 ± 0.16 | -0.35 |
+| MVTec AD | I-AUROC | 4 | 97.2 ± 0.9 | 97.42 ± 0.39 | +0.22 |
+| MVTec AD | I-AP | 4 | 98.6 ± 0.5 | 98.71 ± 0.10 | +0.11 |
+| MVTec AD | P-AUROC | 4 | 97.6 ± 0.2 | 97.65 ± 0.09 | +0.05 |
+| MVTec AD | P-PRO | 4 | 93.8 ± 0.6 | 93.76 ± 0.15 | -0.04 |
+| VisA | I-AUROC | 1 | 90.5 ± 2.1 | 91.00 ± 0.51 | +0.50 |
+| VisA | I-AP | 1 | 91.2 ± 1.8 | 91.73 ± 0.59 | +0.53 |
+| VisA | P-AUROC | 1 | 98.2 ± 0.1 | 98.28 ± 0.05 | +0.08 |
+| VisA | P-PRO | 1 | 92.5 ± 0.7 | 92.20 ± 0.32 | -0.30 |
+| VisA | I-AUROC | 2 | 91.2 ± 1.4 | 91.52 ± 0.58 | +0.32 |
+| VisA | I-AP | 2 | 91.9 ± 1.4 | 91.96 ± 0.72 | +0.06 |
+| VisA | P-AUROC | 2 | 98.4 ± 0.1 | 98.42 ± 0.03 | +0.02 |
+| VisA | P-PRO | 2 | 92.9 ± 0.4 | 92.90 ± 0.24 | +0.00 |
+| VisA | I-AUROC | 4 | 92.2 ± 1.3 | 92.95 ± 0.35 | +0.75 |
+| VisA | I-AP | 4 | 92.5 ± 1.2 | 93.23 ± 0.41 | +0.73 |
+| VisA | P-AUROC | 4 | 98.5 ± 0.1 | 98.55 ± 0.03 | +0.05 |
+| VisA | P-PRO | 4 | 93.4 ± 0.5 | 93.35 ± 0.21 | -0.05 |
+
+Zero-shot is one deterministic run (paper Table 1); few-shot is the mean over seeds 1 to 5 (paper Table 2). All values in %. The zero-shot values also agree with the logs the authors ship with their weights, for every category, to 0.000002 on the 0-1 scale. The few-shot reference images of the paper are not known (the authors use random seeds), so those rows can only agree within the run-to-run spread; all of them are within one standard deviation of the paper.
 
 Run records, per-run values and every deviation from the paper's setup are in [reproduction/REPRODUCTION.md](reproduction/REPRODUCTION.md).
 
