@@ -18,3 +18,8 @@ weights/
 .vscode/
 .DS_Store
 Thumbs.db
+_upstream/
+code/
+results/maps/
+reproduction/results/maps/
+!reproduction/figures/*.png
