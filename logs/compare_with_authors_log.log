@@ -1,0 +1,5 @@
+mvtec: 16 rows, 112 values compared, largest absolute difference 0.000002
+btad: 4 rows, 28 values compared, largest absolute difference 0.000002
+dagm: 11 rows, 77 values compared, largest absolute difference 0.000001
+dtd: 13 rows, 91 values compared, largest absolute difference 0.000002
+visa: 13 rows, 91 values compared, largest absolute difference 0.000002
